@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       METABLOCK_API_TOKEN: ${{ secrets.METABLOCK_API_TOKEN }}
+      METABLOCK_ORG_ID: ${{ secrets.METABLOCK_ORG_ID }}
       METABLOCK_SPACE: mblock
 
     steps:

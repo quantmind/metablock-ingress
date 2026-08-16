@@ -5,8 +5,11 @@ inputs:
     description: "Metablock API token - can be set as METABLOCK_API_TOKEN env variable"
   space:
     description: "Metablock Space - can be set as METABLOCK_SPACE env variable"
+  org:
+    description: "Metablock organization id - can be set as METABLOCK_ORG_ID env variable"
   path:
-    description: "Path to yaml files of blocks - can be set as METABLOCK_PATH env variable"
+    description: "Path to yaml files of blocks"
+    default: "."
 runs:
   using: "docker"
   image: "Dockerfile"
@@ -18,3 +21,5 @@ runs:
     - ${{ inputs.token }}
     - "--space"
     - ${{ inputs.space }}
+    - "--org"
+    - ${{ inputs.org }}
