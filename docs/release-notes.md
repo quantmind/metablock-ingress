@@ -1,5 +1,11 @@
 # Release notes
 
+## v2.1.1
+
+Picks up [metablock](https://pypi.org/project/metablock/) 3.0.0. The metablock API no longer returns the `service_id` of a block, and the 2.x client cannot read a block without it, so `metablock apply` would fail. The inputs of the action are unchanged.
+
+[Full changelog](https://github.com/quantmind/metablock-ingress/compare/v2.1.0...v2.1.1)
+
 ## v2.1.0
 
 Brings the action up to date with version 2 of the [metablock](https://pypi.org/project/metablock/)
